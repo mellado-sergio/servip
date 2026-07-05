@@ -1,0 +1,32 @@
+:root {
+  --accent: #1f7a4d;
+  --accent-dark: #145c39;
+  --danger: #d1453b;
+  --text-h: #1a1a1a;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+  font: 16px/145% var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+}
+
+body {
+  color: var(--text-h);
+}
+
+button {
+  font-family: inherit;
+}
